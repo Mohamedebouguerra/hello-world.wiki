@@ -1,4 +1,4 @@
-Welcome to the hello-world wiki! here you will find a package of links that will lead you to multiple learning ressources, i suggest to go with the following order if you are totally new with Python and data science in general. 
+Welcome to my special hello-world wiki! here you will find a package of links that will lead you to multiple learning ressources, i suggest to go with the following order if you are totally new with Python and data science in general. 
 
 1. https://www.youtube.com/user/thenewboston | Explore the basics of Python in a funny way with Bucky. 
 
