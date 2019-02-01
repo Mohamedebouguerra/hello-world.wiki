@@ -4,7 +4,7 @@ Welcome to the hello-world wiki! here you will find a package of links that will
 
 2. https://www.cs.uky.edu/~keen/115/Haltermanpythonbook.pdf | Learn to program with Python by RL HALTERMAN.
 
-3. https://www.youtube.com/user/sentdex | Learn data analysis and data visulization using these powerfull frameworks, Pandas & Numpy for data analysis, Matplotlib & Seaborn for data visulization.
+3. https://www.youtube.com/user/sentdex | Learn data analysis and data visualization using these powerfull frameworks, Pandas & Numpy for data analysis, Matplotlib & Seaborn for data visualization.
 
 4. https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ | Extra lessons in Pandas and Matplotlib. 
 
