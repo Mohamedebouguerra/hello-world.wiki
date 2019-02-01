@@ -12,4 +12,4 @@ Welcome to the hello-world wiki! here you will find a package of links that will
 
 6. https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ | Introduction to data modeling & Maching learning using scikit_learn framework.
 
-8. http://index-of.es/Varios-2/Machine%20Learning%20With%20Python.pdf | Master Maching learning with this awsome book by JASON BROWNLEE.
+7. http://index-of.es/Varios-2/Machine%20Learning%20With%20Python.pdf | Master Maching learning and start your first project with this awsome book by JASON BROWNLEE.
