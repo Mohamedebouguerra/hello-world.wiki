@@ -10,6 +10,6 @@ Welcome to the hello-world wiki! here you will find a package of links that will
 
 5. https://www.bu.edu/tech/files/2017/09/Python-for-Data-Analysis.pdf | one of the best books honestly to master data analysis and data visulization by WES McKENNY.
 
-6. https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ | Introduction to data modeling Maching learning using scikit_learn 
+6. https://www.youtube.com/channel/UCh9nVJoWXmFb7sLApWGcLPQ | Introduction to data modeling & Maching learning using scikit_learn framework.
 
 8. http://index-of.es/Varios-2/Machine%20Learning%20With%20Python.pdf | Master Maching learning with this awsome book by JASON BROWNLEE.
